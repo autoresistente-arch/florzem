@@ -142,7 +142,7 @@
         grid-template-columns: 1.05fr 1fr;
         align-items: center;
         gap: 20px;
-        padding: 44px 64px;
+        padding: 44px max(34px, calc((100vw - 1120px) / 2 + 34px));
         min-height: 400px;
         cursor: pointer;
       }
@@ -777,11 +777,20 @@
       footer a {
         text-decoration: underline;
       }
+      footer hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        width: 97%;
+        margin: 16px auto;
+      }
       footer .wrap {
         display: flex;
         justify-content: space-between;
         gap: 16px;
         flex-wrap: wrap;
+      }
+      footer .footer-bottom {
+        align-items: center;
       }
       footer b {
         color: var(--ink);
@@ -810,7 +819,7 @@
       @media (max-width: 760px) {
         .slide {
           grid-template-columns: 1fr;
-          padding: 32px 24px 56px;
+          padding: 32px 29px 56px;
           text-align: left;
           min-height: 0;
         }
@@ -1605,7 +1614,19 @@
           <a href="#curso">Curso</a> · <a href="#contato">Contato</a> ·
           <a href="#loja">Todos os produtos</a>
         </div>
+      </div>
+      <hr />
+      <div class="wrap footer-bottom">
         <div>© 2026 Florzem. Todos os direitos reservados.</div>
+        <div>
+          Desenvolvido por
+          <a
+            href="https://www.samaumasistemas.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Mauricio Silva</a
+          >
+        </div>
       </div>
     </footer>
 
